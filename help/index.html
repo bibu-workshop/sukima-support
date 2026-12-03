@@ -10,8 +10,94 @@
 <main>
 <header><a class="brand" href="../">Sukima</a><span class="mark" aria-hidden="true"></span><nav><a href="../help/" aria-current="page">Setup guide</a><a href="../support/">Support</a><a href="../privacy/">Privacy</a></nav></header>
 <h1>Setup guide</h1>
-<p>The setup guide will be published here before Sukima is released. Until then, write to <a href="mailto:bibuworkshop@gmail.com">bibuworkshop@gmail.com</a>.</p>
-<footer>Sukima is made by Bibu Workshop. It is an unofficial companion for Anki and is not made by the Anki project.<br>Anki is a registered trademark of Ankitects Pty Ltd. Sukima is not affiliated with or endorsed by Ankitects.</footer>
+<p class="lead">Sukima lets you review your Anki cards on your Apple Watch. Your answers go back into Anki on your Mac, and Anki schedules every card as if you had reviewed it there.</p>
+
+<p>Sukima has three parts:</p>
+<ul>
+<li><strong>Sukima for Anki</strong>, a free add-on, which picks the cards for your watch and saves your answers in Anki;</li>
+<li><strong>Sukima Sync</strong>, in your Mac's menu bar (on your Mac it is called Sukima), which carries cards and answers between Anki and your watch;</li>
+<li><strong>Sukima</strong> on your Apple Watch, where you study.</li>
+</ul>
+<p>Cards and answers travel through your own iCloud. Sukima never signs in to AnkiWeb and never asks for your AnkiWeb password.</p>
+<p>To try Sukima before setting anything up, open it on your watch and tap <strong>Try a Sample Deck</strong>.</p>
+
+<h2 id="setup">Setting up</h2>
+<p>You need:</p>
+<ul>
+<li>a Mac with macOS 27 or later and <a href="https://apps.ankiweb.net">Anki</a> 26.09 or later;</li>
+<li>an Apple Watch with watchOS 27 or later;</li>
+<li>the same Apple Account signed in to iCloud on your Mac and on the iPhone your watch is paired with.</li>
+</ul>
+
+<h3>1. Install the add-on in Anki</h3>
+<p>Download the newest <strong>.ankiaddon</strong> file from the <a href="https://github.com/bibu-workshop/sukima-anki-addon/releases/latest">add-on's releases page</a>. Double-click it, or in Anki choose Tools › Add-ons › Install from File… and pick it. Then restart Anki.</p>
+
+<h3 id="choose-a-deck">2. Choose a deck for your watch</h3>
+<p>In Anki, choose Tools › Sukima: Choose Apple Watch Deck… and pick the deck you want to study on your watch. A deck with sub-decks sends them too. Its due review cards go to your watch at the next sync. Later you can choose another deck on the watch itself.</p>
+
+<h3>3. Open Sukima Sync on your Mac</h3>
+<p>Install <strong>Sukima Sync</strong> from the Mac App Store and open it. On your Mac it is called Sukima. It lives in the menu bar; click its icon to see what it is doing.</p>
+<p>The first time, it asks for one folder: click <strong>Choose Folder…</strong>, then <strong>Allow</strong>. The window opens on the right folder, named Sukima, which the add-on created when Anki restarted. If it isn't there, check that the add-on is installed and Anki has been restarted, then choose again.</p>
+
+<h3>4. Install Sukima on your watch</h3>
+<p>Get <strong>Sukima</strong> from the App Store on your iPhone or on your watch.</p>
+
+<h3>5. Sync</h3>
+<p>Click <strong>Sync to Anki</strong> in Sukima Sync; it opens Anki if Anki is closed. Then open Sukima on your watch, and your due cards are there. If your watch has no cards for today, tap <strong>Ask Mac for cards</strong>.</p>
+<p>After that, keep Anki open on your Mac while you study. Sukima Sync checks for answers every minute (you can change how often in its Settings) and saves them once you have left Anki alone for a minute.</p>
+
+<h2 id="studying">Studying on your watch</h2>
+<ul>
+<li>Sukima gives you twenty cards at a time.</li>
+<li>Tap a card to turn it over and see the answer.</li>
+<li>Swipe to answer: left for <strong>Again</strong>, down for <strong>Hard</strong>, right for <strong>Good</strong>, up for <strong>Easy</strong>. Anki decides when each card comes back.</li>
+<li>Your watch works without a connection. It keeps your answers and sends them when it can.</li>
+<li>To see the short tour again, scroll down the start screen with the Digital Crown and choose <strong>How to study</strong>.</li>
+</ul>
+<p>Sukima sends only due review cards. New cards, cards still in learning, and a few kinds of cards stay in Anki; the <a href="../support/#why-some-cards-are-not-on-my-watch">support page</a> lists them.</p>
+
+<h2 id="syncing">When your answers reach Anki</h2>
+<p>When Anki is open on your Mac. Sukima Sync then saves your answers into Anki through Anki's own scheduler and sends your watch its next cards. It waits until you have left Anki alone for a minute, and never syncs while a review or an Anki window such as Browse is open. Until then, your answers are kept safely on your watch or in your iCloud.</p>
+<p>Sukima Sync opens Anki only when you click <strong>Sync to Anki</strong> or ask for cards from your watch. An answer is never saved twice, even if a sync is interrupted.</p>
+<p>Choose Sync History… in Sukima Sync's menu to see each sync and what happened to each answer.</p>
+
+<h2 id="update-add-on">Updating the add-on</h2>
+<p>When Sukima Sync says the add-on needs updating, your answers are safe on your Mac. To update:</p>
+<ol>
+<li>Download the newest <strong>.ankiaddon</strong> file from the <a href="https://github.com/bibu-workshop/sukima-anki-addon/releases/latest">add-on's releases page</a>.</li>
+<li>Double-click it, or in Anki choose Tools › Add-ons › Install from File…. Anki replaces the old version.</li>
+<li>Restart Anki. Sukima Sync then syncs as usual.</li>
+</ol>
+
+<h2 id="problems">When Sukima Sync needs you</h2>
+<p>Every message says where your answers are. While a message shows, they are safe.</p>
+<h3>Anki is not installed</h3>
+<p>Install Anki from <a href="https://apps.ankiweb.net">apps.ankiweb.net</a>, then follow <a href="#setup">Setting up</a>.</p>
+<h3>The Anki add-on is not installed</h3>
+<p>Install it as in <a href="#setup">step 1</a>, restart Anki, then sync.</p>
+<h3>The Anki add-on needs updating, or this Anki is newer than the add-on supports</h3>
+<p>See <a href="#update-add-on">Updating the add-on</a>.</p>
+<h3>iCloud is unavailable</h3>
+<p>Answers stay on your watch until iCloud is back; nothing is lost. Check that this Mac, and the iPhone paired with your watch, are signed in to iCloud with the same Apple Account.</p>
+<h3>Sync didn't finish</h3>
+<p>Anki closed before the sync was done. Open Anki and click <strong>Sync Again</strong>. Answers already in Anki won't be added twice.</p>
+<h3>Anki needs a full sync, or Anki could not sync</h3>
+<p>Finish syncing in Anki itself (the sync button at the top of Anki's main window), then click <strong>Sync Again</strong>.</p>
+
+<h2 id="purchase">Free trial and unlock</h2>
+<p>The watch app and the add-on are free. Sukima Sync is free to download, with a 21-day free trial; after it, a one-time purchase keeps new cards coming to your watch. There is no subscription. Answers you have already given are always saved to Anki, trial or not. Start the trial, unlock or restore a purchase in Sukima Sync's Settings, under Purchase.</p>
+
+<h2 id="removing">Removing Sukima</h2>
+<ol>
+<li>Let Sukima Sync sync once more with Anki open, so no answers are left waiting.</li>
+<li>Delete Sukima from your watch, and Sukima Sync from your Mac.</li>
+<li>In Anki, choose Tools › Add-ons, select Sukima for Anki, and click Delete.</li>
+</ol>
+<p>Your Anki collection keeps every answer that was saved.</p>
+
+<p>Still stuck? Write to <a href="mailto:bibuworkshop@gmail.com">bibuworkshop@gmail.com</a>; the <a href="../support/">support page</a> says what to include.</p>
+
+<footer>Sukima is made by Bibu Workshop. It is an unofficial companion for Anki and is not made by the Anki project.<br>Anki is a registered trademark of Ankitects Pty Ltd. Sukima is not affiliated with or endorsed by Ankitects.<br>SAT is a trademark of the College Board. MCAT is a trademark of the AAMC. Neither is affiliated with or endorses Sukima.</footer>
 </main>
 </body>
 </html>
